@@ -1,3 +1,9 @@
+# 我的运行结果（罗世锌 2025681021）
+
+- 环境：Python 3.9+，需要 numpy / matplotlib / scikit-learn
+- 运行：`python main.py --completed`
+- 验证准确率：logistic 0.9111（41/45），random forest 0.9556（43/45）
+- 图：`outputs/` 下 6 张核心图 
 # Project 2 · Classifier visualization
 
 Use Matplotlib to show what fitted classifiers predict on the Iris dataset. The supplied `main.py` prepares the data, fits the models and calls the plotting functions. Complete the four required functions in `tasks.py`, then add an explained extension of your choice.
